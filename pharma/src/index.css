@@ -1,0 +1,163 @@
+/* Global styles for the pharmaceutical e-commerce application */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* Ensure app takes full height */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content grows to fill available space */
+main {
+  flex: 1;
+}
+
+/* Hover effect for category and product cards */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Product card styling */
+.product-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Image object fit for product images */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Utility class for minimum height */
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+/* Utility class for flex grow */
+.flex-grow-1 {
+  flex-grow: 1;
+}
+
+/* Navbar brand styling */
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #0d6efd !important;
+}
+
+/* Search input styling */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Badge styling */
+.badge {
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+}
+
+/* Button styling */
+.btn {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Text truncate for long product names */
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Rating stars color */
+.text-warning {
+  color: #ffc107 !important;
+}
+
+/* Category button styling */
+.category-btn {
+  transition: all 0.3s ease;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.category-btn:hover {
+  border-color: #0d6efd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(13, 110, 253, 0.15);
+}
+
+.category-btn.active {
+  background-color: #0d6efd !important;
+  color: white !important;
+  border-color: #0d6efd;
+}
+
+/* Horizontal scroll for categories */
+.overflow-x-auto {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.overflow-x-auto::-webkit-scrollbar {
+  height: 6px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
